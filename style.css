@@ -1,0 +1,104 @@
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex; /* makes items horizontal */
+  background-color: #333;
+  display: flex;
+  justify-content: flex-end;s
+}
+
+nav ul li {
+  margin: 0;
+}
+
+nav ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 20px;
+  text-decoration: none;
+}
+
+nav ul li a:hover {
+  background-color: #575757;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+section{
+    min-height: 100vh;
+    padding: 50px;
+    border-bottom: 1px solid #ccc;
+    background-color: black;
+}
+
+.title{
+    text-align: center;
+    font-size: 100px;
+    color: white;
+}
+
+.text{
+    color: white;
+    font-size: 200%;
+    text-align: left;
+}
+
+#profile{
+  min-height: 170vh;        
+  justify-content: center; 
+  align-items: center;      
+  text-align: center;      
+  padding: 50px;
+}
+
+.pfp {
+  width: 400px;            
+  border-radius: 10px;      
+  margin-bottom: 20px;      
+}
+
+home{
+    margin: 5cm;
+}
+
+.txt2{
+    color: white;
+    font-size: 200%;
+}
+
+#Achievements{
+  min-height: 150vh;        
+  justify-content: center; 
+  align-items: center;      
+  text-align: center;      
+  padding: 50px;
+}
+
+.ach{
+    width: 600px;
+    padding: 50px;
+    height: 500px;
+}
+
+#contact{
+  justify-content: center; 
+  align-items: center;      
+  text-align: center;      
+  padding: 50px;
+}
+
+.gmail{
+    height: 400px;
+    width: 500px;
+    align-items: center;
+}
+
+.facebook{
+    height: 400px;
+    width: 500px;
+    align-items: center;
+}
